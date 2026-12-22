@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/siakad.unj.ac.id.ico",
     "slug": "siakad-unj",
     "status": "up",
-    "uptime": "29.09%",
+    "uptime": "29.18%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "59.06%",
-    "time": 908,
-    "timeDay": 836,
-    "timeWeek": 764,
-    "timeMonth": 802,
+    "uptimeYear": "59.35%",
+    "time": 907,
+    "timeDay": 808,
+    "timeWeek": 767,
+    "timeMonth": 800,
     "timeYear": 908,
     "dailyMinutesDown": {
       "2026-05-19": 705,
@@ -164,7 +164,6 @@
       "2025-12-25": 1440,
       "2025-12-24": 1440,
       "2025-12-23": 1440,
-      "2025-12-22": 1440,
       "2026-10-17": 106
     }
   },
@@ -180,10 +179,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 136,
-    "timeDay": 62,
-    "timeWeek": 144,
-    "timeMonth": 125,
-    "timeYear": 122,
+    "timeDay": 244,
+    "timeWeek": 153,
+    "timeMonth": 133,
+    "timeYear": 123,
     "dailyMinutesDown": {
       "2026-01-10": 25
     }
@@ -194,16 +193,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/wuno.rmecha.my.id.ico",
     "slug": "wuno-bot-documentation-site",
     "status": "up",
-    "uptime": "82.33%",
+    "uptime": "82.34%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "21.66%",
-    "time": 383,
-    "timeDay": 192,
-    "timeWeek": 268,
-    "timeMonth": 248,
-    "timeYear": 297,
+    "uptimeYear": "21.95%",
+    "time": 382,
+    "timeDay": 207,
+    "timeWeek": 247,
+    "timeMonth": 250,
+    "timeYear": 296,
     "dailyMinutesDown": {
       "2026-10-03": 103,
       "2026-10-02": 1440,
@@ -489,8 +488,7 @@
       "2025-12-26": 1440,
       "2025-12-25": 1440,
       "2025-12-24": 1440,
-      "2025-12-23": 1440,
-      "2025-12-22": 1440
+      "2025-12-23": 1440
     }
   },
   {
@@ -503,11 +501,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "94.14%",
+    "uptimeYear": "94.44%",
     "time": 316,
-    "timeDay": 407,
-    "timeWeek": 408,
-    "timeMonth": 271,
+    "timeDay": 307,
+    "timeWeek": 398,
+    "timeMonth": 266,
     "timeYear": 295,
     "dailyMinutesDown": {
       "2026-01-11": 718,
@@ -529,8 +527,7 @@
       "2025-12-26": 1440,
       "2025-12-25": 1440,
       "2025-12-24": 1440,
-      "2025-12-23": 1440,
-      "2025-12-22": 1440
+      "2025-12-23": 1440
     }
   },
   {
@@ -544,11 +541,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 638,
-    "timeDay": 646,
-    "timeWeek": 526,
-    "timeMonth": 532,
-    "timeYear": 594,
+    "time": 639,
+    "timeDay": 746,
+    "timeWeek": 594,
+    "timeMonth": 553,
+    "timeYear": 596,
     "dailyMinutesDown": {
       "2026-01-10": 25
     }
